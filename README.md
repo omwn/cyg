@@ -1,3 +1,5 @@
+**Please note that the code for the `cyg` library has been migrated into omwn/cygnet. This codebase will no longer be updated.**
+
 # cyg
 
 A small, dependency-free Python library to query the [Cygnet](https://github.com/omwn/cygnet) multilingual wordnet database.
